@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Message - PhishLock</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="logo">🛡️ PhishLock</div>
+    <nav>
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="#choose">Analyzer</a>
+    </nav>
+</header>
+
+<section class="choose-section" id="choose">
+
+    <h1>What Would You Like to Check?</h1>
+
+    <p>Select the type of message you want to analyze.</p>
+
+    <div class="choice-container">
+
+        <a href="{{ url_for('analyzer') }}?type=email" class="choice-card">
+            <div class="choice-icon">📧</div>
+            <h2>Check Email</h2>
+            <p>Analyze suspicious emails and detect phishing attempts.</p>
+            <span>Analyze Email →</span>
+        </a>
+
+        <a href="{{ url_for('analyzer') }}?type=sms" class="choice-card">
+            <div class="choice-icon">💬</div>
+            <h2>Check SMS</h2>
+            <p>Check suspicious text messages and protect yourself.</p>
+            <span>Analyze SMS →</span>
+        </a>
+
+    </div>
+
+    <a href="{{ url_for('home') }}" class="back-link">
+        ← Back to Home
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 PhishLock. All Rights Reserved.</p>
+    <p>Stay Alert. Stay Secure.</p>
+</footer>
+
+</body>
+</html>
